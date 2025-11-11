@@ -1,0 +1,262 @@
+# ============================================
+# HeroAI - Comprehensive .gitignore
+# ============================================
+
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.venv/
+venv/
+ENV/
+env/
+.uv/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Python type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# ============================================
+# Node.js / Next.js
+# ============================================
+node_modules/
+.npm
+.eslintcache
+.next/
+out/
+build/
+dist/
+.nuxt/
+.cache/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.vercel
+.turbo
+*.tsbuildinfo
+
+# Next.js
+.next/
+out/
+.vercel
+
+# ============================================
+# Environment Variables
+# ============================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+*.env
+
+# ============================================
+# IDE / Editors
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+*.code-workspace
+
+# ============================================
+# Project-Specific Directories
+# ============================================
+# User-generated data (audio, text answers)
+data/users/
+data/**/*.txt
+data/**/*.mp3
+data/**/*.wav
+data/**/*.ogg
+data/**/*.webm
+data/**/*.m4a
+
+# Cache directories
+cache/
+cache/**/*
+!cache/.gitkeep
+
+# Backup files
+backups/
+backups/**/*
+!backups/.gitkeep
+
+# Log files
+logs/
+logs/**/*
+*.log
+*.log.*
+!logs/.gitkeep
+
+# ============================================
+# Database Files
+# ============================================
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+llm_cache.db
+llm_cache.db-shm
+llm_cache.db-wal
+
+# ============================================
+# Docker / Qdrant
+# ============================================
+qdrant_storage/
+docker-compose.override.yml
+.dockerignore
+
+# ============================================
+# Testing
+# ============================================
+.coverage
+.coverage.*
+.pytest_cache/
+.nyc_output/
+coverage/
+*.cover
+.hypothesis/
+.tox/
+htmlcov/
+test-results/
+playwright-report/
+playwright/.cache/
+
+# ============================================
+# OS-Specific Files
+# ============================================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.directory
+.Trash-*
+.nfs*
+
+# ============================================
+# Temporary Files
+# ============================================
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+*.orig
+*.rej
+*.sublime-*
+
+# ============================================
+# Build Artifacts
+# ============================================
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+*.tar.gz
+
+# ============================================
+# Security / Secrets
+# ============================================
+*.pem
+*.key
+*.cert
+*.crt
+secrets/
+.secrets
+*.secret
+
+# ============================================
+# Documentation Build
+# ============================================
+docs/_build/
+site/
+
+# ============================================
+# Miscellaneous
+# ============================================
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.dmg
+*.iso
+.vscode-test/
+.nyc_output/
+.cache/
+
+# Keep empty directories (optional - remove if not needed)
+!.gitkeep

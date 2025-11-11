@@ -1,0 +1,45 @@
+[project]
+name = "hero-ai-backend"
+version = "0.1.0"
+description = "HeroAI Backend - AI Interview Assistant API"
+requires-python = ">=3.11"
+dependencies = [
+    "python-dotenv>=1.0.0", # Environment variable management
+    "requests>=2.32.5",
+    "supabase>=2.24.0",
+    # Phase 2 dependencies
+    "fastapi>=0.115.0", # Web framework
+    "uvicorn[standard]>=0.32.0", # ASGI server
+    "pydantic>=2.9.0", # Data validation
+    "pydantic-settings>=2.5.0", # Settings management
+    # Phase 3 dependencies
+    "python-jose[cryptography]>=3.3.0", # JWT handling
+    "passlib[bcrypt]>=1.7.4", # Password hashing
+    "python-multipart>=0.0.12", # Form data handling
+    "email-validator>=2.0.0", # Email validation for Pydantic
+    # Phase 6 dependencies
+    "langchain>=0.3.0", # LLM framework
+    "langchain-openai>=0.2.0", # OpenAI integration
+    "langgraph>=0.2.0", # Agent orchestration
+    "langsmith>=0.1.0", # Optional, for observability
+    # Phase 7 dependencies
+    "langchain-community>=0.3.0", # SQLite cache and other community integrations
+    "guardrails-ai>=0.4.0", # Input/output validation
+    # Phase 9 dependencies
+    "openai>=1.0.0", # OpenAI API client for Whisper transcription
+    # Phase 12 dependencies
+    "qdrant-client>=1.7.0", # Qdrant Python client
+    "langchain-qdrant>=0.1.0", # LangChain Qdrant integration
+    # Phase 13 dependencies
+    "tavily-python>=0.3.0", # Tavily API client for research
+    # Phase 15 dependencies
+    "slowapi>=0.1.9", # Rate limiting for FastAPI
+    "python-dateutil>=2.9.0", # Date utilities for backup/restore
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
